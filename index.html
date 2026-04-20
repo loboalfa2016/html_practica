@@ -1,120 +1,133 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>practica semana 1</title>
+    <title>Práctica Semana 1</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="header">
-        <nav class="nav">
-            <h1 class="logo">Emanuel Sandoval</h1>
-            <ul class="menu">
-                <li><a href="#inicio" class="active">inicio</a></li>
-                <li><a href="#sobre-mi" class="active">sobre mi</a></li>
-                <li><a href="#proyectos" class="active">proyectos</a></li>
-                <li><a href="#contacto" class="active">contacto</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main>
-        <section id="inicio" class="hero">
-            <h2>Hola, soy Emanuel </h2>
-            <p>Desarrollador Backend en formación</p>
-        </section>
-        <section id="sobre-mi" class="section">
-            <article class="container">
-                <h2>Perfil</h2>
-                <p>soy un tecnico en desarrollo de software
-                    <br>
-                    me gusta programar y aprender nuevas tecnologias
-                </p>
+
+<header class="header">
+    <nav class="nav">
+        <h1 class="logo">Emanuel Sandoval</h1>
+        <ul class="menu">
+            <li><a href="#inicio" >Inicio</a></li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#lenguajes">Lenguajes</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <!-- INICIO -->
+    <section id="inicio" class="hero">
+        <h2>Hola, soy Emanuel</h2>
+        <p>Desarrollador Backend en formación</p>
+    </section>
+
+    <!-- SOBRE MI -->
+    <section id="sobre-mi" class="section">
+        <article>
+            <h2>Sobre mí</h2>
+            <p>
+                Soy técnico en desarrollo de software <br>
+                Me gusta programar y aprender nuevas tecnologías
+            </p>
+        </article>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="section">
+        <h2>Proyectos</h2>
+        <div class="cards">
+
+            <article class="card">
+                <h3>Proyecto 1</h3>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
             </article>
-        </section>
-        <section id="proyectos" class="section">
-            <div class="cards">
-                <article class="card">
-                    <h3>proyecto 1</h3>
-                    <ul>
-                        <li>HTML</li>
-                
-                        <li>CSS</li>
-                        
-                        <li>JavaScript</li>
-                    </ul>
-                </article>
-                 <article class="card">
-                    <h3>proyecto 2</h3>
-                    <ul>
-                        <li>Python</li>
-                        <li>Flask</li>
-                        <li>SQL</li>
-                    </ul>
-                </article>
-                 <article class="card">
-                    <h3>proyecto 3</h3>
-                    <ul>
-                        <li>React</li>
-                        <li>Node.js</li>
-                        <li>MongoDB</li>
-                    </ul>
-                </article>
-            </div>
-        </section>
-        <section id="contacto" class="section">
-            <h2>contacto</h2>
-            <address>
-                <p>email: emanuelsandovaljimenez@gmail.com
-                    <br>
-                    telefono: 123456789
-                </p>
-                
-            </address>
-        </section> 
-        <section>
-            <div class="Tickets">
-                <a href=""></a>
-            </div>
-        </section>
-        <section id="lenguajes" class="section">
-            <h2>tecnologias que uso</h2>
-            <div class="contenedor">
-                <article class="tickets">
-                    <img src="img/python.jpeg" alt=""> 
-                    <div class="info">
-                        backend y automatizaciones
-                    </div>
-                </article>
-                <article class="tickets">
-                    <img src="img/HTML.jpeg" alt=""> 
-                    <div class="info">
-                        estructura de sitios web
-                    </div>
-                </article>
-                <article class="tickets">
-                    <img src="img/css-3.svg" alt=""> 
-                    <div class="info">
-                        diseño de sitios web
-                    </div>
-                </article>
-                <article class="tickets">
-                    <img src="img/JS.jpeg" alt=""> 
-                    <div class="info">
-                        interactividad de sitios web
-                    </div>
-                </article>
-                <article class="tickets">
-                    <img src="img/phpmyadmin-logo.avif" alt=""> 
-                    <div class="info">
-                        gestion de bases de datos
-                    </div>
-                </article>
-            </div>
-        </section>
-    </main>
-    <footer class="footer">
-        <p>&copy; derechos reservados 2026 emanuelsandovaljimenez</p>
-    </footer>
+
+            <article class="card">
+                <h3>Proyecto 2</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>Flask</li>
+                    <li>SQL</li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <h3>Proyecto 3</h3>
+                <ul>
+                    <li>React</li>
+                    <li>Node.js</li>
+                    <li>MongoDB</li>
+                </ul>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- TECNOLOGÍAS -->
+    <section id="lenguajes" class="section">
+        <h2>Tecnologías que uso</h2>
+
+        <div class="contenedor">
+
+            <article class="tickets">
+                <img src="img/python.jpeg" alt="Python">
+                <div class="info">Backend y automatizaciones</div>
+            </article>
+
+            <article class="tickets">
+                <img src="img/HTML.jpeg" alt="HTML">
+                <div class="info">Estructura web</div>
+            </article>
+
+            <article class="tickets">
+                <img src="img/css-3.svg" alt="CSS">
+                <div class="info">Diseño web</div>
+            </article>
+
+            <article class="tickets">
+                <img src="img/JS.png" alt="JavaScript">
+                <div class="info">Interactividad</div>
+            </article>
+
+            <article class="tickets">
+                <img src="img/phpmyadmin-logo.avif" alt="Base de datos">
+                <div class="info">Bases de datos</div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section">
+        <h2>Contacto</h2>
+        <address>
+            <p>
+                Email: emanuelsandovaljimenez@gmail.com <br>
+                Teléfono: 123456789
+            </p>
+        </address>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <p>Emanuel Sandoval - 2026</p>
+</footer>
+
+<!-- JS -->
+<script src="script.js"></script>
+
 </body>
 </html>
