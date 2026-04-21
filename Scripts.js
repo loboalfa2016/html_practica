@@ -1,3 +1,4 @@
+
 document.querySelectorAll('.menu a').forEach(link => {
     link.addEventListener('click', function(e) {
         e.preventDefault();
@@ -10,21 +11,16 @@ const sections = document.querySelectorAll("section");
 const navLinks = document.querySelectorAll(".menu a");
 
 window.addEventListener("scroll", () => {
-
     let current = "";
 
-    if (window.scrollY < 100) {
-        current = "inicio";
-    } else {
-        sections.forEach(section => {
-            const sectionTop = section.offsetTop - 120;
-            const sectionHeight = section.offsetHeight;
+    sections.forEach(section => {
+        const rect = section.getBoundingClientRect();
 
-            if (window.scrollY >= sectionTop && window.scrollY < sectionTop + sectionHeight) {
-                current = section.getAttribute("id");
-            }
-        });
-    }
+        // Detecta la sección que está en el centro de la pantalla
+        if (rect.top <= 150 && rect.bottom >= 150) {
+            current = section.id;
+        }
+    });
 
     navLinks.forEach(link => {
         link.classList.remove("active");
@@ -33,10 +29,10 @@ window.addEventListener("scroll", () => {
             link.classList.add("active");
         }
     });
-
 });
 
-const observer = new IntersectionObserver((entries) => {
+
+const observer = new IntersectionObserver(entries => {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
             entry.target.classList.add("show");
@@ -49,4 +45,5 @@ document.querySelectorAll("section").forEach(section => {
     observer.observe(section);
 });
 
+/* ACTIVAR ESTADO AL CARGAR */
 window.dispatchEvent(new Event("scroll"));
